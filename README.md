@@ -24,6 +24,6 @@ Built on QMK, with a Mac and a Windows app for key mapping, lighting and firmwar
 It finds similar and blurry photos on the device, without uploading them. I made it alone.<br>
 `Swift`
 
-Most of this code is in private repositories, so there is not much to see here. I am happy to show it in a call.
+Most of these repositories are private. I am happy to walk you through how the projects work.
 
 [balazskiraly.com](https://balazskiraly.com) · [LinkedIn](https://www.linkedin.com/in/kiraly-balazs/)
