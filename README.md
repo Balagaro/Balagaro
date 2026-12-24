@@ -5,15 +5,15 @@ Computer Science student at ELTE in Budapest, software engineer at [FiveLegFox](
 ### Projects
 
 **[FiveLegFox](https://fivelegfox.com)** · 3D building design in the browser<br>
-I work on turning floor plans into 3D models, and on the Python code that edits the walls and rooms.<br>
-`TypeScript` `Python` `React` `Three.js`
+I work on turning floor plans into 3D models, on the Python code that edits the walls and rooms, and on the Stripe billing.<br>
+`TypeScript` `Python` `React` `Three.js` `Stripe`
 
 **[Judgement Academy](https://judgementacademy.com)** · website and booking system of a DJ studio in Budapest<br>
 I wrote most of the backend and moved it from Firebase to PostgreSQL.<br>
 `Node.js` `PostgreSQL` `React` `Docker`
 
 **[Focusive](https://focusive.hu)** · focus app for iPhone and Android, in development<br>
-It locks distracting apps while you focus and pays you in coins for it. I write the apps and the server side.<br>
+It locks distracting apps while you focus and pays you in coins for it. I am the only programmer: I wrote both apps and the server side, and many of the features are my idea.<br>
 `Swift` `Kotlin` `Firebase`
 
 **Glyf** · firmware and desktop apps for Keychron keyboards<br>
