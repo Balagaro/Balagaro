@@ -1,59 +1,29 @@
-<h1 align="left">Hey! My name is Balázs!</h1>
+# Balázs Király
 
-###
+Computer Science student at ELTE in Budapest, software engineer at [FiveLegFox](https://fivelegfox.com).
 
-<p align="left">Currently a student:)</p>
+### Projects
 
-###
+**[FiveLegFox](https://fivelegfox.com)** · 3D building design in the browser<br>
+I work on turning floor plans into 3D models, and on the Python code that edits the walls and rooms.<br>
+`TypeScript` `Python` `React` `Three.js`
 
-<h2 align="left">About me</h2>
+**[Judgement Academy](https://judgementacademy.com)** · website and booking system of a DJ studio in Budapest<br>
+I wrote most of the backend and moved it from Firebase to PostgreSQL.<br>
+`Node.js` `PostgreSQL` `React` `Docker`
 
-###
+**[Focusive](https://focusive.hu)** · focus app for iPhone and Android, in development<br>
+It locks distracting apps while you focus and pays you in coins for it. I write the apps and the server side.<br>
+`Swift` `Kotlin` `Firebase`
 
-<p align="left">✨<br>📚</p>
+**Glyf** · firmware and desktop apps for Keychron keyboards<br>
+Built on QMK, with a Mac and a Windows app for key mapping, lighting and firmware updates.<br>
+`C` `Swift` `C#`
 
-###
+**[ISweepMate](https://apps.apple.com/app/isweepmate/id6746047659)** · photo cleaner for iPhone, on the App Store<br>
+It finds similar and blurry photos on the device, without uploading them. I made it alone.<br>
+`Swift`
 
-<h2 align="left">I code with</h2>
+Most of this code is in private repositories, so there is not much to see here. I am happy to show it in a call.
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="40" alt="aftereffects logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="webstorm logo"  />
-</div>
-
-###
+[balazskiraly.com](https://balazskiraly.com) · [LinkedIn](https://www.linkedin.com/in/kiraly-balazs/)
